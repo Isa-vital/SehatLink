@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case study: Canada’s rural and senior digital divide – SehatLink</title>
+  <meta name="description" content="Case study on the rural and senior digital divide in Canada and its effect on virtual health care, and how SehatLink's native-language, voice and offline design choices respond to it.">
+  <meta name="theme-color" content="#0f5c57">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Gurmukhi:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!--
+    DESIGN PRINCIPLES on this page:
+    - Emphasis: big stat numbers and the bar chart pull attention to the gap; the orange bars mark the groups that are behind.
+    - Contrast: teal bars for the benchmark group versus warm orange bars for the gap group; text always carries the value too.
+    - Hierarchy: h1 > h2 for case, evidence, implications, response > h3; stats before narrative.
+    - Balance: chart on one side, interpretation on the other; image and text alternate.
+    - Alignment and proximity: each design response row pairs a problem and its answer side by side.
+    - Repetition and consistency: the same stat tiles, cards and callout styles used on the other pages.
+    - White space: wide spacing around the chart so the comparison reads at a glance.
+    DESIGN ELEMENTS: layout, colour, typography, imagery (WebP illustration), navigation (sticky), content (evidence-led),
+    graphics (CSS bar chart built with semantic list markup).
+  -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top site-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="assets/img/favicon.svg" alt="" width="32" height="32"> SehatLink</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav-menu">
+          <ul class="navbar-nav ms-auto mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html" data-en="Home" data-pa="ਘਰ" data-hi="होम">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html" data-en="About" data-pa="ਸਾਡੇ ਬਾਰੇ" data-hi="परिचय">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="topic.html" data-en="SehatLink" data-pa="ਸਿਹਤਲਿੰਕ" data-hi="सेहतलिंक">SehatLink</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="case-study.html" data-en="Case study" data-pa="ਕੇਸ ਅਧਿਐਨ" data-hi="केस स्टडी">Case study</a></li>
+            <li class="nav-item"><a class="nav-link" href="resources.html" data-en="Resources" data-pa="ਸਰੋਤ" data-hi="संसाधन">Resources</a></li>
+          </ul>
+          <div class="nav-tools d-flex flex-wrap gap-2 align-items-center ms-lg-3">
+            <div class="tool-group" role="group" aria-label="Language">
+              <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+              <button type="button" data-lang="pa" lang="pa" aria-pressed="false" aria-label="ਪੰਜਾਬੀ (Punjabi)">ਪੰਜਾਬੀ</button>
+              <button type="button" data-lang="hi" lang="hi" aria-pressed="false" aria-label="हिन्दी (Hindi)">हिन्दी</button>
+            </div>
+            <div class="tool-group" role="group" aria-label="Text size">
+              <button type="button" data-font="down" aria-label="Decrease text size">A-</button>
+              <button type="button" data-font="up" aria-label="Increase text size">A+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Content page 2 · Case study</span>
+        <h1>Canada’s rural and senior digital divide</h1>
+        <p class="lead mb-0">What the gap in connectivity and use means for virtual health care, and why it shapes SehatLink’s design.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="situation-title">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <span class="eyebrow">1 · The situation</span>
+            <h2 id="situation-title">Connected on paper, not for everyone</h2>
+            <p>Canada is often described as well connected, yet access and use are not evenly shared. Rural households are less likely to have fast home internet than urban ones, and older Canadians use the internet less than the population as a whole.</p>
+            <p>Both patterns matter for health care, because more and more of it is delivered online.</p>
+          </div>
+          <div class="col-lg-6">
+            <figure class="mb-0">
+              <img class="figure-img" src="assets/img/rural-connectivity.webp" width="1200" height="675" loading="lazy"
+                   alt="Illustration of a rural landscape: a signal tower strongly broadcasting near some houses on the left, and a weak Wi-Fi symbol hovering over a distant house on the right.">
+              <figcaption>Illustration: strong signal in one place, a weak one in another.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" aria-labelledby="evidence-title">
+      <div class="container">
+        <span class="eyebrow">2 · The evidence</span>
+        <h2 id="evidence-title" class="mb-4">Two gaps, in numbers</h2>
+        <div class="row g-4 mb-5">
+          <div class="col-6 col-lg-3"><div class="stat"><span class="num">99.8%</span><span class="label">urban households with 50/10 Mbps, 2024</span></div></div>
+          <div class="col-6 col-lg-3"><div class="stat accent"><span class="num">87.4%</span><span class="label">rural households with 50/10 Mbps, 2024</span></div></div>
+          <div class="col-6 col-lg-3"><div class="stat"><span class="num">95%</span><span class="label">all Canadians 15+ using the internet, 2022</span></div></div>
+          <div class="col-6 col-lg-3"><div class="stat accent"><span class="num">82.6%</span><span class="label">Canadian seniors using the internet, 2022</span></div></div>
+        </div>
+
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <figure class="mb-0" aria-labelledby="chart-caption">
+              <h3 class="h5" id="chart-caption">Share of households and people (%)</h3>
+              <p class="chart-group-title">Households with 50/10 Mbps internet, 2024</p>
+              <ul class="chart">
+                <li>
+                  <div class="chart-label"><span>Urban households</span><span>99.8%</span></div>
+                  <div class="chart-track" aria-hidden="true"><div class="chart-bar" style="--w:99.8%"></div></div>
+                </li>
+                <li>
+                  <div class="chart-label"><span>Rural households</span><span>87.4%</span></div>
+                  <div class="chart-track" aria-hidden="true"><div class="chart-bar accent" style="--w:87.4%"></div></div>
+                </li>
+              </ul>
+              <p class="chart-group-title">People using the internet, 2022</p>
+              <ul class="chart">
+                <li>
+                  <div class="chart-label"><span>All Canadians aged 15+</span><span>95%</span></div>
+                  <div class="chart-track" aria-hidden="true"><div class="chart-bar" style="--w:95%"></div></div>
+                </li>
+                <li>
+                  <div class="chart-label"><span>Seniors</span><span>82.6%</span></div>
+                  <div class="chart-track" aria-hidden="true"><div class="chart-bar accent" style="--w:82.6%"></div></div>
+                </li>
+              </ul>
+              <figcaption>Bars start at zero. Each gap is about 12.4 percentage points. Figures are from the student’s research; see the ISED and Library of Parliament entries on the <a href="resources.html">Resources</a> page.</figcaption>
+            </figure>
+          </div>
+          <div class="col-lg-5">
+            <h3>How to read it</h3>
+            <p>Even small-looking gaps affect real people. Nearly one in eight rural households lacked 50/10 Mbps service in 2024, and roughly one in six seniors was not using the internet in 2022.</p>
+            <p>These are different measures (household service versus personal use), so they are shown separately rather than combined.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="impact-title">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <span class="eyebrow">3 · The effect on virtual health care</span>
+            <h2 id="impact-title">When the digital divide becomes a health divide</h2>
+            <p>When appointments, results and advice move online, people on the wrong side of the divide risk falling behind on care too. Poor connections, less experience with devices and different preferences all get in the way.</p>
+            <p>One of those preferences is clear in the research: older Canadians tend to prefer phone visits to video. A tool that assumes a fast connection and confident video use may simply not suit them.</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="callout">
+              <p class="mb-2"><strong>Link to van Dijk’s four stages</strong></p>
+              <p class="mb-0">Access (stage 2) is necessary but not sufficient. Motivation, digital skills and actual usage still decide whether technology helps. Better broadband alone will not close a health gap.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" aria-labelledby="response-title">
+      <div class="container">
+        <span class="eyebrow">4 · From case to design</span>
+        <h2 id="response-title">How SehatLink responds</h2>
+        <p class="mb-4">Each design choice answers a specific part of the problem above.</p>
+
+        <div class="response-row">
+          <div class="row g-3 align-items-start">
+            <div class="col-md-5"><span class="pill accent">The problem</span><p class="mt-2 mb-0">Skills and confidence are lower for many older adults, and video-first tools can feel out of reach.</p></div>
+            <div class="col-md-7"><span class="pill">The design choice: native language</span><p class="mt-2 mb-0">Punjabi, Hindi or English with large buttons lowers the barrier at the motivation and skills stages.</p></div>
+          </div>
+        </div>
+        <div class="response-row">
+          <div class="row g-3 align-items-start">
+            <div class="col-md-5"><span class="pill accent">The problem</span><p class="mt-2 mb-0">Older Canadians prefer phone visits to video, which suggests a preference for talking over typing and tapping.</p></div>
+            <div class="col-md-7"><span class="pill">The design choice: voice input</span><p class="mt-2 mb-0">Speaking a reading is closer to a phone call than to a form, so the parent does less typing and navigating.</p></div>
+          </div>
+        </div>
+        <div class="response-row">
+          <div class="row g-3 align-items-start">
+            <div class="col-md-5"><span class="pill accent">The problem</span><p class="mt-2 mb-0">Connections are weaker and less reliable outside well-served areas, such as 87.4% 50/10 coverage in rural Canada.</p></div>
+            <div class="col-md-7"><span class="pill">The design choice: offline-first</span><p class="mt-2 mb-0">Entries are saved on the phone and sync when the connection returns, so a dropped connection never loses a reading.</p></div>
+          </div>
+        </div>
+        <div class="response-row">
+          <div class="row g-3 align-items-start">
+            <div class="col-md-5"><span class="pill accent">The problem</span><p class="mt-2 mb-0">Online health tools can feel like surveillance, which erodes trust and use.</p></div>
+            <div class="col-md-7"><span class="pill">The design choice: parent-controlled sharing</span><p class="mt-2 mb-0">The parent decides what is shared and with whom, which supports actual, continued usage.</p></div>
+          </div>
+        </div>
+
+        <div class="callout mt-5">
+          <p class="mb-2"><strong>A note on scope</strong></p>
+          <p class="mb-0">These figures describe Canada. SehatLink’s parents live in India, so the case is used as a worked example of how access, skills and preferences interact, not as a measure of India’s own connectivity. Explore the idea itself on the <a href="topic.html">SehatLink page</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <p class="footer-disclaimer">Student project for <span class="placeholder">[COURSE NAME]</span>. Not medical advice. SehatLink is a conceptual capstone idea.</p>
+          <p>Lab 2: Website Development · Master of Arts in Digital Media and Global Communications · University of Niagara Falls Canada</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="topic.html">SehatLink</a></li>
+            <li><a href="case-study.html">Case study</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2>Credits</h2>
+          <ul>
+            <li>Images: original illustrations created for this project.</li>
+            <li>Video: “How The Digital Divide Affects Older Adults”, Digitunity, via YouTube.</li>
+            <li>Fonts: Fraunces, Source Sans 3, Noto Sans Gurmukhi and Noto Sans Devanagari (Google Fonts, SIL Open Font License). Built with Bootstrap 5.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

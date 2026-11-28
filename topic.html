@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore SehatLink – the problem, the app, the risks</title>
+  <meta name="description" content="Explore SehatLink, a conceptual diaspora family health app: the problem it addresses, how it works, who benefits, and the risks and ethics. Includes an interactive demo of the reading screen.">
+  <meta name="theme-color" content="#0f5c57">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Gurmukhi:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!--
+    DESIGN PRINCIPLES on this page:
+    - Hierarchy: h1 > h2 for each of the five sections > h3 for cards and steps; each section has an eyebrow label.
+    - Emphasis: the numbered flow diagram and the large demo screen are the visual focal points; the warm accent marks alerts.
+    - Contrast: alternating white, tint and sand section backgrounds separate topics; status colours always pair with an icon and text.
+    - Balance: text and visuals alternate left and right (demo and video) to keep the long page from feeling lopsided.
+    - Repetition and consistency: cards, pills and callouts reuse one style; every step uses the same numbered marker.
+    - Alignment and proximity: related items (steps, benefits, risks) sit in aligned grids with consistent gutters.
+    - White space: large vertical padding between sections and a narrow measure for body text.
+    DESIGN ELEMENTS: layout (grid), colour (variables), typography (Fraunces + Source Sans 3), imagery (WebP + video),
+    navigation (sticky navbar, in-page anchor), content (plain-language copy), graphics (inline SVG flow diagram, demo UI).
+  -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top site-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="assets/img/favicon.svg" alt="" width="32" height="32"> SehatLink</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav-menu">
+          <ul class="navbar-nav ms-auto mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html" data-en="Home" data-pa="ਘਰ" data-hi="होम">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html" data-en="About" data-pa="ਸਾਡੇ ਬਾਰੇ" data-hi="परिचय">About</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="topic.html" data-en="SehatLink" data-pa="ਸਿਹਤਲਿੰਕ" data-hi="सेहतलिंक">SehatLink</a></li>
+            <li class="nav-item"><a class="nav-link" href="case-study.html" data-en="Case study" data-pa="ਕੇਸ ਅਧਿਐਨ" data-hi="केस स्टडी">Case study</a></li>
+            <li class="nav-item"><a class="nav-link" href="resources.html" data-en="Resources" data-pa="ਸਰੋਤ" data-hi="संसाधन">Resources</a></li>
+          </ul>
+          <div class="nav-tools d-flex flex-wrap gap-2 align-items-center ms-lg-3">
+            <div class="tool-group" role="group" aria-label="Language">
+              <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+              <button type="button" data-lang="pa" lang="pa" aria-pressed="false" aria-label="ਪੰਜਾਬੀ (Punjabi)">ਪੰਜਾਬੀ</button>
+              <button type="button" data-lang="hi" lang="hi" aria-pressed="false" aria-label="हिन्दी (Hindi)">हिन्दी</button>
+            </div>
+            <div class="tool-group" role="group" aria-label="Text size">
+              <button type="button" data-font="down" aria-label="Decrease text size">A-</button>
+              <button type="button" data-font="up" aria-label="Increase text size">A+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Content page 1</span>
+        <h1>Explore SehatLink</h1>
+        <p class="lead mb-0">A conceptual app that helps families abroad support ageing parents’ everyday health at home in India.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <span class="eyebrow">1 · The problem</span>
+            <h2 id="problem-title">Care across distance is hard</h2>
+            <p>Many families live across borders. Adult children in places like Canada want to look after parents in India, but everyday health, such as blood sugar and blood pressure, is hard to follow from far away. Research on transnational caregiving (Baldassar et al., 2007) shows that families care for each other across borders, and the idea of “polymedia” (Madianou &amp; Miller, 2012) describes how they combine many communication tools to do it.</p>
+            <p>The need is large. About 101 million people are living with diabetes in India and 136 million with prediabetes (Anjana et al., 2023).</p>
+          </div>
+          <div class="col-lg-6">
+            <h3 class="h5">Why access alone is not enough</h3>
+            <p>Van Dijk (2020) describes four stages of the digital divide. Missing any one of them can keep a person from benefiting from technology.</p>
+            <div class="row g-3">
+              <div class="col-6"><div class="stat"><span class="num">1</span><span class="label"><strong>Motivation</strong><br>Wanting to use it</span></div></div>
+              <div class="col-6"><div class="stat"><span class="num">2</span><span class="label"><strong>Physical access</strong><br>Device and connection</span></div></div>
+              <div class="col-6"><div class="stat"><span class="num">3</span><span class="label"><strong>Digital skills</strong><br>Knowing how to use it</span></div></div>
+              <div class="col-6"><div class="stat accent"><span class="num">4</span><span class="label"><strong>Actual usage</strong><br>Using it in daily life</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" aria-labelledby="how-title">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="eyebrow">2 · How the app works</span>
+          <h2 id="how-title">From a parent’s reading to a doctor’s summary</h2>
+          <p>Four simple steps. Each stage is designed so that the parent only ever has to do the first one.</p>
+        </div>
+
+        <figure class="mb-5">
+          <!-- Wide diagram for tablets and desktops -->
+          <svg class="flow-diagram d-none d-md-block" viewBox="0 0 1000 220" role="img" aria-labelledby="flow-h-title flow-h-desc">
+            <title id="flow-h-title">How SehatLink works</title>
+            <desc id="flow-h-desc">Four steps from left to right: 1. The parent logs a reading. 2. It syncs when the phone is online. 3. The child sees it on a dashboard and gets an alert if it is out of range. 4. A summary can be shared with the parent's local doctor.</desc>
+            <defs><marker id="ah-h" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="arrow-head"/></marker></defs>
+            <g>
+              <rect class="node" x="10" y="45" width="200" height="140" rx="20"/>
+              <circle class="step-num" cx="40" cy="45" r="20"/><text class="step-num-text" x="40" y="51">1</text>
+              <text class="t-title" x="110" y="105">Parent logs</text><text class="t-title" x="110" y="130">a reading</text>
+              <text class="t-sub" x="110" y="160">Big buttons + voice</text>
+            </g>
+            <line class="arrow" x1="216" y1="115" x2="262" y2="115" marker-end="url(#ah-h)"/>
+            <g>
+              <rect class="node" x="270" y="45" width="200" height="140" rx="20"/>
+              <circle class="step-num" cx="300" cy="45" r="20"/><text class="step-num-text" x="300" y="51">2</text>
+              <text class="t-title" x="370" y="105">Syncs when</text><text class="t-title" x="370" y="130">online</text>
+              <text class="t-sub" x="370" y="160">Saved offline first</text>
+            </g>
+            <line class="arrow" x1="476" y1="115" x2="522" y2="115" marker-end="url(#ah-h)"/>
+            <g>
+              <rect class="node node-accent" x="530" y="45" width="200" height="140" rx="20"/>
+              <circle class="step-num" cx="560" cy="45" r="20"/><text class="step-num-text" x="560" y="51">3</text>
+              <text class="t-title" x="630" y="105">Child’s dashboard</text><text class="t-title" x="630" y="130">and alert</text>
+              <text class="t-sub" x="630" y="160">Out-of-range warning</text>
+            </g>
+            <line class="arrow" x1="736" y1="115" x2="782" y2="115" marker-end="url(#ah-h)"/>
+            <g>
+              <rect class="node" x="790" y="45" width="200" height="140" rx="20"/>
+              <circle class="step-num" cx="820" cy="45" r="20"/><text class="step-num-text" x="820" y="51">4</text>
+              <text class="t-title" x="890" y="105">Doctor summary</text><text class="t-title" x="890" y="130">shared</text>
+              <text class="t-sub" x="890" y="160">Parent controls it</text>
+            </g>
+          </svg>
+
+          <!-- Tall diagram for phones -->
+          <svg class="flow-diagram d-md-none" viewBox="0 0 360 780" role="img" aria-labelledby="flow-v-title flow-v-desc">
+            <title id="flow-v-title">How SehatLink works</title>
+            <desc id="flow-v-desc">Four steps from top to bottom: 1. The parent logs a reading. 2. It syncs when the phone is online. 3. The child sees it on a dashboard and gets an alert if it is out of range. 4. A summary can be shared with the parent's local doctor.</desc>
+            <defs><marker id="ah-v" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="arrow-head"/></marker></defs>
+            <g>
+              <rect class="node" x="30" y="25" width="300" height="140" rx="20"/>
+              <circle class="step-num" cx="60" cy="25" r="20"/><text class="step-num-text" x="60" y="31">1</text>
+              <text class="t-title" x="180" y="85">Parent logs</text><text class="t-title" x="180" y="110">a reading</text>
+              <text class="t-sub" x="180" y="140">Big buttons + voice</text>
+            </g>
+            <line class="arrow" x1="180" y1="172" x2="180" y2="214" marker-end="url(#ah-v)"/>
+            <g>
+              <rect class="node" x="30" y="225" width="300" height="140" rx="20"/>
+              <circle class="step-num" cx="60" cy="225" r="20"/><text class="step-num-text" x="60" y="231">2</text>
+              <text class="t-title" x="180" y="285">Syncs when</text><text class="t-title" x="180" y="310">online</text>
+              <text class="t-sub" x="180" y="340">Saved offline first</text>
+            </g>
+            <line class="arrow" x1="180" y1="372" x2="180" y2="414" marker-end="url(#ah-v)"/>
+            <g>
+              <rect class="node node-accent" x="30" y="425" width="300" height="140" rx="20"/>
+              <circle class="step-num" cx="60" cy="425" r="20"/><text class="step-num-text" x="60" y="431">3</text>
+              <text class="t-title" x="180" y="485">Child’s dashboard</text><text class="t-title" x="180" y="510">and alert</text>
+              <text class="t-sub" x="180" y="540">Out-of-range warning</text>
+            </g>
+            <line class="arrow" x1="180" y1="572" x2="180" y2="614" marker-end="url(#ah-v)"/>
+            <g>
+              <rect class="node" x="30" y="625" width="300" height="140" rx="20"/>
+              <circle class="step-num" cx="60" cy="625" r="20"/><text class="step-num-text" x="60" y="631">4</text>
+              <text class="t-title" x="180" y="685">Doctor summary</text><text class="t-title" x="180" y="710">shared</text>
+              <text class="t-sub" x="180" y="740">Parent controls it</text>
+            </g>
+          </svg>
+          <figcaption class="text-center">Flow diagram: parent logs reading → sync → child’s dashboard and alert → doctor summary.</figcaption>
+        </figure>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="card-site card-teal"><div class="card-body">
+              <h3 class="h5">Own language</h3>
+              <p class="mb-0">Parents use the app in Punjabi, Hindi or English.</p>
+            </div></div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card-site card-teal"><div class="card-body">
+              <h3 class="h5">Very simple</h3>
+              <p class="mb-0">Large buttons and voice input keep logging a reading easy.</p>
+            </div></div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card-site card-accent"><div class="card-body">
+              <h3 class="h5">Built for low bandwidth</h3>
+              <p class="mb-0">Entries are saved offline and sync when the connection returns.</p>
+            </div></div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card-site card-accent"><div class="card-body">
+              <h3 class="h5">Alerts and sharing</h3>
+              <p class="mb-0">Children are alerted when a value is outside the safe range and can share a summary with the local doctor.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="try" aria-labelledby="demo-heading">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div id="demo" class="demo-shell" role="group" aria-labelledby="demo-title">
+              <div class="demo-top">
+                <h3 class="demo-title" id="demo-title">My sugar reading</h3>
+                <span class="demo-badge">DEMO</span>
+              </div>
+              <div class="demo-body">
+                <div class="demo-display">
+                  <label for="bg-value">Blood sugar</label>
+                  <input id="bg-value" type="number" inputmode="numeric" min="20" max="600" step="1" value="110">
+                  <div class="demo-unit">mg/dL</div>
+                </div>
+                <div class="demo-steps">
+                  <button type="button" class="demo-btn step" data-step="-5" aria-label="Decrease by 5">− 5</button>
+                  <button type="button" class="demo-btn step" data-step="5" aria-label="Increase by 5">+ 5</button>
+                </div>
+                <button type="button" id="demo-save" class="demo-btn save">Save reading</button>
+                <button type="button" id="demo-voice" class="demo-btn voice"><span aria-hidden="true">🎤</span> Speak the number</button>
+                <div id="demo-feedback" class="demo-feedback" role="status" aria-live="polite"></div>
+                <ul id="demo-log" class="demo-log" aria-label="Recent readings in this demo"></ul>
+                <p class="demo-note">Demo only. The range used here is an example, not medical advice. Nothing is stored or sent.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2">
+            <span class="eyebrow">Interactive demo</span>
+            <h2 id="demo-heading">Try the reading screen</h2>
+            <p>This is how a parent might log a blood-sugar reading: one big number, big buttons, and a clear answer. Type a value, use the plus and minus buttons, or speak it if your browser supports voice input, then press <strong>Save reading</strong>.</p>
+            <div class="callout">
+              <p class="mb-0"><strong>This is a classroom demo, not medical advice.</strong> The “in range” limits are illustrative only. Always ask a doctor or pharmacist about real readings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" aria-labelledby="benefit-title">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="eyebrow">3 · Who benefits</span>
+          <h2 id="benefit-title">Three people, one shared picture</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card-site card-teal"><div class="card-body">
+              <h3>Ageing parents</h3>
+              <p class="mb-0">An easy, familiar-language way to keep track of their own health, with control over what is shared and with whom.</p>
+            </div></div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-site card-accent"><div class="card-body">
+              <h3>Adult children abroad</h3>
+              <p class="mb-0">Readings they can see from anywhere, and an alert when something falls outside the safe range, so worry turns into action.</p>
+            </div></div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-site card-teal"><div class="card-body">
+              <h3>Local doctors</h3>
+              <p class="mb-0">A shared summary of recent readings from the parent, which can support, but never replace, a proper consultation.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="video-title">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <span class="eyebrow">Watch</span>
+            <h2 id="video-title">The digital divide and older adults</h2>
+            <p>A short video from Digitunity (about two minutes) on how the digital divide affects older adults. It is useful background for why SehatLink starts from the parent’s needs, not the technology.</p>
+            <p><a href="https://www.youtube.com/watch?v=IOd9q22nGs0" rel="noopener">Watch on YouTube</a></p>
+          </div>
+          <div class="col-lg-7">
+            <div class="video-wrap">
+              <iframe src="https://www.youtube-nocookie.com/embed/IOd9q22nGs0"
+                      title="How The Digital Divide Affects Older Adults, video by Digitunity on YouTube"
+                      loading="lazy"
+                      allow="accelerometer; encrypted-media; picture-in-picture; web-share"
+                      referrerpolicy="strict-origin-when-cross-origin"
+                      allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" aria-labelledby="risks-title">
+      <div class="container">
+        <span class="eyebrow">4 · Risks and ethics</span>
+        <h2 id="risks-title" class="mb-4">What must be handled with care</h2>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="card-site card-accent"><div class="card-body">
+              <h3 class="h5">Sensitive cross-border data</h3>
+              <p class="mb-0">Health data would travel between India and Canada, so it must respect privacy law on both sides: Canada’s PIPEDA and India’s Digital Personal Data Protection (DPDP) Act 2023.</p>
+            </div></div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card-site card-accent"><div class="card-body">
+              <h3 class="h5">Care, not surveillance</h3>
+              <p class="mb-0">Monitoring can feel like being watched. That is why parents control what is shared and with whom.</p>
+            </div></div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card-site card-accent"><div class="card-body">
+              <h3 class="h5">Support, never replace</h3>
+              <p class="mb-0">The app supports professional care. It never replaces doctors, and its alerts are prompts to talk to one.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="culture-title">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <span class="eyebrow">Culture and identity</span>
+            <h2 id="culture-title">Why language and culture belong in the design</h2>
+            <p>Diaspora identity travels through media. The global reach of Punjabi music, for example Diljit Dosanjh’s performance at Coachella 2023, shows how a language and culture can feel at home far from where it began.</p>
+            <p>SehatLink borrows that idea for health: a tool that speaks Punjabi or Hindi, and feels familiar, is easier to trust and use.</p>
+          </div>
+          <div class="col-lg-5 d-flex align-items-center">
+            <div class="callout w-100">
+              <p class="mb-2"><strong>Keep going</strong></p>
+              <p class="mb-0">See how these ideas hold up against real figures in the <a href="case-study.html">Canadian case study</a>, or read more in the <a href="resources.html">resources</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <p class="footer-disclaimer">Student project for <span class="placeholder">[COURSE NAME]</span>. Not medical advice. SehatLink is a conceptual capstone idea.</p>
+          <p>Lab 2: Website Development · Master of Arts in Digital Media and Global Communications · University of Niagara Falls Canada</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="topic.html">SehatLink</a></li>
+            <li><a href="case-study.html">Case study</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2>Credits</h2>
+          <ul>
+            <li>Images: original illustrations created for this project.</li>
+            <li>Video: “How The Digital Divide Affects Older Adults”, Digitunity, via YouTube.</li>
+            <li>Fonts: Fraunces, Source Sans 3, Noto Sans Gurmukhi and Noto Sans Devanagari (Google Fonts, SIL Open Font License). Built with Bootstrap 5.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

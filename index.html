@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SehatLink – Family health across borders | Home</title>
+  <meta name="description" content="SehatLink is a conceptual diaspora family health app: parents in India log simple readings in Punjabi, Hindi or English, and children abroad stay informed. A Lab 2 student website.">
+  <meta name="theme-color" content="#0f5c57">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Gurmukhi:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!--
+    DESIGN PRINCIPLES on this page:
+    - Emphasis: the hero headline is the largest, highest-contrast element; the orange button is the only warm CTA.
+    - Hierarchy: h1 > lead tagline > h2 section titles > card titles, with a consistent type scale.
+    - Balance: two-column hero (text left, illustration right) with generous space on both sides.
+    - Contrast: deep teal and dark text against an off-white ground; warm orange accent for action.
+    - Repetition and consistency: the three overview cards share one card style, icon style and "read more" pattern.
+    - Alignment and proximity: left-aligned text on one grid; related stats sit together in a row.
+    - White space: large section padding keeps the page calm and readable.
+    DESIGN ELEMENTS: layout (Bootstrap grid), colour (CSS variables), typography (Fraunces + Source Sans 3),
+    imagery (WebP illustration), navigation (sticky navbar), content (plain language), graphics (inline SVG icons).
+  -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top site-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="assets/img/favicon.svg" alt="" width="32" height="32"> SehatLink</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav-menu">
+          <ul class="navbar-nav ms-auto mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html" data-en="Home" data-pa="ਘਰ" data-hi="होम">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html" data-en="About" data-pa="ਸਾਡੇ ਬਾਰੇ" data-hi="परिचय">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="topic.html" data-en="SehatLink" data-pa="ਸਿਹਤਲਿੰਕ" data-hi="सेहतलिंक">SehatLink</a></li>
+            <li class="nav-item"><a class="nav-link" href="case-study.html" data-en="Case study" data-pa="ਕੇਸ ਅਧਿਐਨ" data-hi="केस स्टडी">Case study</a></li>
+            <li class="nav-item"><a class="nav-link" href="resources.html" data-en="Resources" data-pa="ਸਰੋਤ" data-hi="संसाधन">Resources</a></li>
+          </ul>
+          <div class="nav-tools d-flex flex-wrap gap-2 align-items-center ms-lg-3">
+            <div class="tool-group" role="group" aria-label="Language">
+              <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+              <button type="button" data-lang="pa" lang="pa" aria-pressed="false" aria-label="ਪੰਜਾਬੀ (Punjabi)">ਪੰਜਾਬੀ</button>
+              <button type="button" data-lang="hi" lang="hi" aria-pressed="false" aria-label="हिन्दी (Hindi)">हिन्दी</button>
+            </div>
+            <div class="tool-group" role="group" aria-label="Text size">
+              <button type="button" data-font="down" aria-label="Decrease text size">A-</button>
+              <button type="button" data-font="up" aria-label="Increase text size">A+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="eyebrow">Lab 2 · Website Development</span>
+            <h1 id="hero-title" data-en="Health care that reaches across borders" data-pa="ਸਰਹੱਦਾਂ ਪਾਰ ਪਹੁੰਚਦੀ ਸਿਹਤ ਸੰਭਾਲ" data-hi="सीमाओं के पार पहुँचती स्वास्थ्य देखभाल">Health care that reaches across borders</h1>
+            <p class="lead mt-3" id="hero-tagline" data-en="SehatLink helps families abroad look after ageing parents in India, in Punjabi, Hindi or English." data-pa="ਸਿਹਤਲਿੰਕ ਵਿਦੇਸ਼ ਵਿੱਚ ਰਹਿੰਦੇ ਪਰਿਵਾਰਾਂ ਨੂੰ ਭਾਰਤ ਵਿੱਚ ਆਪਣੇ ਬਜ਼ੁਰਗ ਮਾਪਿਆਂ ਦੀ ਸਿਹਤ ਦੀ ਦੇਖਭਾਲ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।" data-hi="सेहतलिंक विदेश में रहने वाले परिवारों को भारत में अपने बुज़ुर्ग माता-पिता की सेहत का ध्यान रखने में मदद करता है।">SehatLink helps families abroad look after ageing parents in India, in Punjabi, Hindi or English.</p>
+            <p>This site explores a conceptual capstone project: a simple, low-bandwidth health app that keeps distance from becoming a barrier to care.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-accent btn-lg" href="topic.html">Explore SehatLink</a>
+              <a class="btn btn-outline-primary btn-lg" href="case-study.html">Read the case study</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img class="figure-img" src="assets/img/hero.webp" width="1200" height="900" fetchpriority="high"
+                 alt="Illustration of two phones joined by a dotted line with a heart. The parent's phone shows a reading of 135 with large Save and voice buttons and the Punjabi word for health. The child's phone shows a trend chart, an alert and a Share with doctor button.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" aria-labelledby="why-title">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <span class="eyebrow">Why it matters</span>
+            <h2 id="why-title">“Sehat” means health</h2>
+            <p>In both Punjabi and Hindi, <em>sehat</em> means “health”. SehatLink is a proposed app for diaspora families: ageing parents in India log everyday readings such as blood sugar and blood pressure, and adult children abroad can follow along and help.</p>
+            <p>Having internet access is not enough on its own. People also need the motivation, the skills and a tool that fits how they actually live.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-sm-4">
+                <div class="stat">
+                  <span class="num">101M</span>
+                  <span class="label">people living with diabetes in India (Anjana et al., 2023)</span>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="stat accent">
+                  <span class="num">87.4%</span>
+                  <span class="label">of rural Canadian households had 50/10 Mbps in 2024, versus 99.8% urban</span>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="stat">
+                  <span class="num">82.6%</span>
+                  <span class="label">of Canadian seniors used the internet in 2022, versus 95% of all Canadians 15+</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="explore-title">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="eyebrow">Explore the site</span>
+          <h2 id="explore-title">Three ways in</h2>
+          <p>Start with the idea, see the evidence behind it, then follow the sources.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <a class="card-site card-teal" href="topic.html">
+              <div class="card-body">
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.600-7 10-7 10z"/><path d="M5 12h4l1.500-3 2.500 6 1.500-3H19"/></svg>
+                </div>
+                <h3>Explore SehatLink</h3>
+                <p>The problem, how the app works, who benefits and the risks. Try a small interactive demo of the reading screen.</p>
+                <span class="card-more">Open the idea →</span>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <a class="card-site card-accent" href="case-study.html">
+              <div class="card-body">
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg>
+                </div>
+                <h3>Case study</h3>
+                <p>The rural and senior digital divide in Canada, what it means for virtual health care, and how it shapes SehatLink’s design.</p>
+                <span class="card-more">Read the case →</span>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <a class="card-site card-teal" href="resources.html">
+              <div class="card-body">
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 7h6"/></svg>
+                </div>
+                <h3>Resources</h3>
+                <p>A curated, annotated reading list on the digital divide, digital health, transnational families, and culture and media.</p>
+                <span class="card-more">Browse sources →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" aria-labelledby="cta-title">
+      <div class="container text-center">
+        <h2 id="cta-title">See the idea in action</h2>
+        <p>Open the demo reading screen and enter a blood-sugar value, the way a parent would. It is a classroom demo and not medical advice.</p>
+        <a class="btn btn-accent btn-lg mt-2" href="topic.html#demo">Try the demo screen</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <p class="footer-disclaimer">Student project for <span class="placeholder">[COURSE NAME]</span>. Not medical advice. SehatLink is a conceptual capstone idea.</p>
+          <p>Lab 2: Website Development · Master of Arts in Digital Media and Global Communications · University of Niagara Falls Canada</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="topic.html">SehatLink</a></li>
+            <li><a href="case-study.html">Case study</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2>Credits</h2>
+          <ul>
+            <li>Images: original illustrations created for this project.</li>
+            <li>Video: “How The Digital Divide Affects Older Adults”, Digitunity, via YouTube.</li>
+            <li>Fonts: Fraunces, Source Sans 3, Noto Sans Gurmukhi and Noto Sans Devanagari (Google Fonts, SIL Open Font License). Built with Bootstrap 5.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
