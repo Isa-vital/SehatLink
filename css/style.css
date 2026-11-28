@@ -64,6 +64,7 @@ h1 { font-size: clamp(2.1rem, 5.5vw, 3.4rem); }
 h2 { font-size: clamp(1.6rem, 3.6vw, 2.2rem); }
 h3 { font-size: 1.3rem; }
 p, li { max-width: 68ch; }
+h1, h2, h3, h4, p, li, .stat { overflow-wrap: anywhere; }
 .text-center p, .text-center li { margin-inline: auto; }
 a { text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: 2px; }
@@ -174,6 +175,9 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Sections and hero */
 .section { padding-block: var(--space-section); }
+/* Keep wide gutters from pushing rows past the viewport on small screens */
+.row.g-5 { --bs-gutter-x: 1.5rem; }
+@media (min-width: 992px) { .row.g-5 { --bs-gutter-x: 3rem; } }
 .section-tint { background: var(--color-primary-tint); }
 .section-sand { background: #f5e9d6; }
 .eyebrow {
