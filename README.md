@@ -43,7 +43,6 @@ Search the project for `[` to find them all.
 
 | Placeholder | Where | Replace with |
 | --- | --- | --- |
-| `[STUDENT FULL NAME]` | `about.html` | Your full name |
 | `[2-3 LINE BACKGROUND]` | `about.html` | A 2–3 line personal and academic background |
 | `[COURSE NAME]` | Footer of all six HTML pages | Your course name (for example “Digital Media and Global Communications Lab 2”) |
 | Placeholder portrait | `about.html`, `assets/img/student-placeholder.webp` | Your own photo as WebP (keep the `alt` text meaningful) |
