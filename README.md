@@ -39,15 +39,13 @@ Note: `404.html` uses root-relative paths (`/css/style.css`, `/index.html`) so i
 
 ## Placeholders to replace
 
-Search the project for `[` to find them all.
+All text placeholders are filled in (name: Harpreet Kaur; course: Foundations of Digital Media; the background line was removed). One item remains:
 
 | Placeholder | Where | Replace with |
 | --- | --- | --- |
-| `[2-3 LINE BACKGROUND]` | `about.html` | A 2–3 line personal and academic background |
-| `[COURSE NAME]` | Footer of all six HTML pages | Your course name (for example “Digital Media and Global Communications Lab 2”) |
 | Placeholder portrait | `about.html`, `assets/img/student-placeholder.webp` | Your own photo as WebP (keep the `alt` text meaningful) |
 
-The `.placeholder` highlight class (yellow background) in `css/style.css` can be removed from the footer and About page once the text is final.
+The unused `.placeholder` highlight class in `css/style.css` can be deleted.
 
 ## Images and credits
 
